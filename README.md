@@ -53,3 +53,8 @@ Use [Issues](https://github.com/Hsc2077/relay-windows/issues) for problems. Incl
 Discovery, pairing, persistence, revocation, media/audio APIs, and certificate pinning have been tested on Windows. Physical-phone installation, router discovery, and hotspot/USB tethering still need device testing.
 
 Relay is closed source. See [LICENSE.txt](LICENSE.txt). Included Microsoft runtime components retain their respective licenses, supplied in the Windows download.
+
+
+You can always reach out to me on linkedin for any queries: https://www.linkedin.com/in/hsethia3
+
+A project by Hardik Sethia
