@@ -1,0 +1,8 @@
+# Public repository allowlist: documentation/checksums only.
+# Binaries belong in GitHub Releases, never application source.
+*
+!.gitignore
+!README.md
+!CHANGELOG.md
+!LICENSE.txt
+!SHA256SUMS.txt

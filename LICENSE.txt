@@ -1,0 +1,9 @@
+Relay for Windows
+Copyright (c) 2026 Hsc2077. All rights reserved.
+
+This repository distributes compiled Relay Windows releases and documentation.
+Relay application source code is not provided, and no open-source license to
+the Relay application is granted by publishing this repository.
+
+Bundled third-party components remain subject to their original licenses.
+Their license and notice texts are included in each Windows release package.
