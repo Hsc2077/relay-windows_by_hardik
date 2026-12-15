@@ -2,7 +2,7 @@
 
 A Windows companion for controlling your laptop's media, sound, and supported display settings from the Relay Android app.
 
-**[Download Relay for Windows (x64)](https://github.com/Hsc2077/relay-windows/releases/latest/download/Relay-Windows-x64.zip)** · [All releases](https://github.com/Hsc2077/relay-windows/releases)
+**[Download Relay for Windows (x64)](https://github.com/Hsc2077/relay-windows_by_hardik/releases/latest/download/Relay-Windows-x64.zip)** · [All releases](https://github.com/Hsc2077/relay-windows_by_hardik/releases)
 
 This is a **Windows binary distribution repository**. Application source code and the Android APK are not published here.
 
@@ -51,7 +51,7 @@ Use a trusted local network for first pairing. You can compare the certificate f
 
 ## Support and validation
 
-Use [Issues](https://github.com/Hsc2077/relay-windows/issues) for problems. Include the Windows version, Relay version, and steps to reproduce. Do not upload pairing data, credentials, or private logs.
+Use [Issues](https://github.com/Hsc2077/relay-windows_by_hardik/issues) for problems. Include the Windows version, Relay version, and steps to reproduce. Do not upload pairing data, credentials, or private logs.
 
 Discovery, pairing, persistence, revocation, media/audio APIs, certificate pinning, authenticated layout backup, and real monitor enumeration have been tested. Display preview timing and rollback were checked with a fake display controller; no physical monitor arrangement was changed during those tests. Physical-phone cutouts/rotation, real display-mode changes, window movement, brightness writes, router discovery, and hotspot/USB tethering still need device testing.
 
